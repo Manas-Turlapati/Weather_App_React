@@ -7,7 +7,6 @@ function SearchBox({setPlace}) {
   let [city,setCity] = useState("");
   let [error,setError] = useState(false);
   let API_KEY = import.meta.env.VITE_API_KEY;
-  console.log(import.meta.env); 
   function changeCity(e){
     setCity(e.target.value);
   }
